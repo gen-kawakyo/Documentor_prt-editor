@@ -1,0 +1,8 @@
+---
+title: 2025年度 数学特訓プリント
+layout: a4-portrait
+font: mincho
+fontSize: 12
+padding: 15
+categoryCode: 2-3
+---

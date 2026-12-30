@@ -1,0 +1,319 @@
+{
+  "contentType": "document",
+  "category": "Handout",
+  "title": "2026年度 神奈川県公立高校入試 特色検査",
+  "documentId": "doc-2026-1bki4x",
+  "issueDate": "2026-11",
+  "writingMode": "horizontal-tb",
+  "isVertical": false,
+  "isVerticalAllowed": true,
+  "meta": {
+    "categoryCode": "2-1",
+    "tags": [
+      "Handout",
+      "分類:2-1"
+    ],
+    "source": "converted-from-md-html"
+  },
+  "children": [
+    {
+      "type": "title",
+      "id": "title-1",
+      "content": "2026年度 神奈川県公立高校入試 特色検査",
+      "style": {
+        "fontSize": "1.45rem",
+        "fontWeight": "bold",
+        "color": "#0f172a",
+        "borderBottom": "2px solid #2563eb",
+        "paddingBottom": "0.3rem",
+        "marginBottom": "0.75rem"
+      }
+    },
+    {
+      "type": "title",
+      "id": "title-2",
+      "content": "【分析・講評編】記号の海を抜け、出題者の「意図のレンズ」を覗き込む",
+      "style": {
+        "fontSize": "1.2rem",
+        "fontWeight": "bold",
+        "color": "#1e3a8a",
+        "borderBottom": "1px solid #93c5fd",
+        "paddingBottom": "0.2rem",
+        "marginTop": "1rem",
+        "marginBottom": "0.5rem"
+      }
+    },
+    {
+      "type": "title",
+      "id": "title-3",
+      "content": "1. 全体概況：教科の垣根の融解と「二重の難易度構造」",
+      "style": {
+        "fontSize": "1.05rem",
+        "fontWeight": "bold",
+        "color": "#1d4ed8",
+        "borderLeft": "4px solid #2563eb",
+        "paddingLeft": "0.5rem",
+        "marginTop": "0.85rem",
+        "marginBottom": "0.4rem"
+      }
+    },
+    {
+      "type": "text-block",
+      "content": "2026年度の神奈川県特色検査（共通・共通選択問題）を一言で総括するならば、<strong>「文理融合のさらなる深化と、意図の看破による二極化」</strong>です。"
+    },
+    {
+      "type": "text-block",
+      "content": "出題された大問は、問1（英語対話 ✕ 微分幾何 ✕ 理科密度）、問2（食品ロス ✕ 乾燥計算 ✕ 乳酸発酵化学）、問3（伝統大工道具 ✕ 規矩術 ✕ 炭素年代 ✕ 木組み空間）、問4（韻の言語学 ✕ 行列ソート ✕ 5層立体迷路）、問5（等高線 ✕ 気象 ✕ マリオット瓶 ✕ 杭支持力）、問6（カナート ✕ バードギール ✕ ヒエログリフ ✕ 影幾何）という、極めて重厚なラインナップでした。"
+    },
+    {
+      "type": "text-block",
+      "content": "今年度の問題を解いた多くの受験生が抱いたであろう「文字数が多くて何から手をつければいいか分からない」「実験やルールの説明が複雑すぎる」という圧倒感の正体は、知識の難しさではありません。<br>今年度の特色検査は、<strong>「字面だけを追う者には底なし沼に見え、出題者の意図を掴んだ者には驚くほどシンプルな骨組みが見える」</strong>という、極端な<strong>二重の難易度構造</strong>を持っていた点に最大の特徴があります。"
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "title",
+      "id": "title-4",
+      "content": "2. 断面①：一見バラバラな資料を貫く「制約（ルール）の数理」",
+      "style": {
+        "fontSize": "1.05rem",
+        "fontWeight": "bold",
+        "color": "#1d4ed8",
+        "borderLeft": "4px solid #2563eb",
+        "paddingLeft": "0.5rem",
+        "marginTop": "0.85rem",
+        "marginBottom": "0.4rem"
+      }
+    },
+    {
+      "type": "text-block",
+      "content": "今年度の特色検査をユニークたらしめている断面の一つは、<strong>「制約条件のモデル化」という共通言語</strong>です。"
+    },
+    {
+      "type": "text-block",
+      "content": "象徴的だったのが問4です。「短歌・ラップの韻」「3×3行列のソート」「5層の立体迷路」という、一見すると何の脈絡もない3つの題材が一つの大問に同居していました。<br>なぜこの3つなのか。出題者が試したかったのは、<strong>「ある厳格なルール（制約）が与えられたとき、そのルールに縛られながら、取りうる状態を論理的に探索できるか」</strong>という、形式推論（Formal Reasoning）の能力です。"
+    },
+    {
+      "type": "text-block",
+      "content": "・韻は「語末の母音を揃える」という言語の制約。<br>・ソートは「縦と横で昇順に並ぶ」という順序関係の制約。<br>・迷路は「壁と重力反転」という空間力学の制約。"
+    },
+    {
+      "type": "text-block",
+      "content": "出題者は、受験生に「知識」を問うているのではありません。「未知のルールを提示されたとき、怯えずにそのルールを受け入れ、数学的な制約として頭の中で動かせるか」という、現代の情報科学やプログラミング的思考の根底にある資質を試しているのです。"
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "title",
+      "id": "title-5",
+      "content": "3. 断面②：「読解」の先にある「意図の看破（洞察）」",
+      "style": {
+        "fontSize": "1.05rem",
+        "fontWeight": "bold",
+        "color": "#1d4ed8",
+        "borderLeft": "4px solid #2563eb",
+        "paddingLeft": "0.5rem",
+        "marginTop": "0.85rem",
+        "marginBottom": "0.4rem"
+      }
+    },
+    {
+      "type": "text-block",
+      "content": "今年度の各設問には、出題者が仕掛けた「意図のレンズ」が明確に埋め込まれていました。"
+    },
+    {
+      "type": "text-block",
+      "content": "例えば、<strong>問5のペットボトル実験（ウ）</strong>。<br>実験ノートには容器X・Y・Z、ストローA・B、親指で塞ぐ操作など、気が遠くなるほどの手順が記されています。しかし、物理の歴史を知る者、あるいは科学的な意図を察知できる者には、これが17世紀の傑作「マリオット瓶（等速排水装置）」の再現であることが即座に見抜けます。<br>「あぁ、出題者は『水面の高さに関係なく、ストローの差分だけで流速が決まること』に気づかせたいのだな」と意図が繋がった瞬間、複雑な表の数値はただの背景と化し、引き算1秒（\\( 6 - 4 = 2 \\) となる組み合わせを探すだけ）で正解へ直行できます。"
+    },
+    {
+      "type": "text-block",
+      "content": "同様の構造は、<strong>問6のヒエログリフ（ウ）</strong>にも現れています。<br>なぜ問題文に唐突に「五十音」という言葉が登場するのか。「象形文字を絵のまま解読させるはずがない。古代文字を五十音に当てはめるということは、母音と子音のアルファベット（ローマ字）として処理させたいのだ」という出題の意図を嗅ぎ取れた受験生だけが、迷わず単語の文字数（スケトウダラ＝6文字）という不変量に目をつけ、最短時間で暗号を破ることができました。"
+    },
+    {
+      "type": "text-block",
+      "content": "逆に言えば、出題者の意図を考えず、問題文の「字面」を一言一句そのまま理解しようと真面目に付き合った受験生ほど、脳のメモリを無駄に消費させられ、時間切れに追い込まれるトラップが精緻に張り巡らされていたと言えます。"
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "title",
+      "id": "title-6",
+      "content": "4. 各大問の出題意図と隠されたメッセージ",
+      "style": {
+        "fontSize": "1.05rem",
+        "fontWeight": "bold",
+        "color": "#1d4ed8",
+        "borderLeft": "4px solid #2563eb",
+        "paddingLeft": "0.5rem",
+        "marginTop": "0.85rem",
+        "marginBottom": "0.4rem"
+      }
+    },
+    {
+      "type": "table",
+      "id": "tbl-1",
+      "style": {
+        "width": "100%",
+        "borderCollapse": "collapse",
+        "margin": "0.75rem 0"
+      },
+      "children": [
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "th",
+              "content": "大問"
+            },
+            {
+              "type": "th",
+              "content": "融合テーマ"
+            },
+            {
+              "type": "th",
+              "content": "出題者が試したかった「真の能力」"
+            }
+          ]
+        },
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "td",
+              "content": "<strong>問1</strong>"
+            },
+            {
+              "type": "td",
+              "content": "英語 ✕ 建築 ✕ 幾何 ✕ 密度"
+            },
+            {
+              "type": "td",
+              "content": "<strong>「日常言語と数理の往復」</strong>：英語の対話という日常的なやり取りの中から、一葉双曲面や密度という普遍的な数学・物理の骨格を抽出し、表から即断できるか。"
+            }
+          ]
+        },
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "td",
+              "content": "<strong>問2</strong>"
+            },
+            {
+              "type": "td",
+              "content": "社会 ✕ 質量比 ✕ 化学発酵"
+            },
+            {
+              "type": "td",
+              "content": "<strong>「不変量を見抜く抽象化」</strong>：生ごみ乾燥では「変わらない固形分」に、乳酸発酵では「グルコースに対する乳酸の質量変換比（100%と50%）」という不変量に着目できるか。"
+            }
+          ]
+        },
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "td",
+              "content": "<strong>問3</strong>"
+            },
+            {
+              "type": "td",
+              "content": "伝統木工 ✕ 規矩術 ✕ 木組み"
+            },
+            {
+              "type": "td",
+              "content": "<strong>「三面図からの空間再構成」</strong>：あえて斜めの見取り図を隠すことで、三次元を二次元図面で捉える製図リテラシーと、「鍵（空洞）がなければ組めない」という工学的直感を試す。"
+            }
+          ]
+        },
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "td",
+              "content": "<strong>問4</strong>"
+            },
+            {
+              "type": "td",
+              "content": "韻 ✕ ソート ✕ 3D迷路"
+            },
+            {
+              "type": "td",
+              "content": "<strong>「制約条件下の最適探索」</strong>：言語・情報・物理という異なる領域において、与えられたルール（制約）の内部で取りうる解の空間を漏れなくシミュレーションできるか。"
+            }
+          ]
+        },
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "td",
+              "content": "<strong>問5</strong>"
+            },
+            {
+              "type": "td",
+              "content": "地形 ✕ 流体 ✕ 地盤力学"
+            },
+            {
+              "type": "td",
+              "content": "<strong>「現象の物理的モデル化」</strong>：身近なペットボトルやスポンジを使って、黒部ダムの巨大水理や高層ビルを襲う「負の摩擦力（地盤沈下）」という現実の工学課題を透視できるか。"
+            }
+          ]
+        },
+        {
+          "type": "tr",
+          "children": [
+            {
+              "type": "td",
+              "content": "<strong>問6</strong>"
+            },
+            {
+              "type": "td",
+              "content": "カナート ✕ 暗号 ✕ ピラミッド"
+            },
+            {
+              "type": "td",
+              "content": "<strong>「古代の知恵と科学の統合」</strong>：自然エネルギー（気化熱・日照）を巧みに利用した古代文明の技術を、現代の中学幾何（特別な直角三角形）や化学の比率で合理的に再証明できるか。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "title",
+      "id": "title-7",
+      "content": "5. 総評：2026年度が示した「これからの学力」",
+      "style": {
+        "fontSize": "1.05rem",
+        "fontWeight": "bold",
+        "color": "#1d4ed8",
+        "borderLeft": "4px solid #2563eb",
+        "paddingLeft": "0.5rem",
+        "marginTop": "0.85rem",
+        "marginBottom": "0.4rem"
+      }
+    },
+    {
+      "type": "text-block",
+      "content": "2026年度の特色検査は、奇問・悪問の類ではありません。むしろ、出題者の設計意図を深く辿れば辿るほど、<strong>「実社会や歴史遺産の中に潜む物理・数学・言語の法則を、中学生の知識でどこまで美しく切り取れるか」</strong>に挑戦した、極めて知的な傑作揃いでした。"
+    },
+    {
+      "type": "text-block",
+      "content": "しかし、それを制限時間50分・60分という過酷な条件下で解かされる中学生にとっては、「文字の多さに呑まれるか、意図を見抜いてショートカットするか」の冷徹な選別試験であったことも紛れもない事実です。"
+    },
+    {
+      "type": "text-block",
+      "content": "神奈川県がこの問題を通じて投げかけているメッセージは明快です。<br><strong>「教科書に閉じこもるな。バラバラに覚えた知識の背後にある『原理』を見よ。そして、目の前の複雑な現象から『出題者（あるいは自然界）が何を意図しているのか』を洞察せよ。」</strong>"
+    },
+    {
+      "type": "text-block",
+      "content": "このメッセージを受け止められるかどうかが、トップ校の門をくぐるための最大の試踏台となった試験でした。"
+    }
+  ]
+}
